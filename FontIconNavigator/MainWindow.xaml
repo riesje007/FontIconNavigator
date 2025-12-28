@@ -26,9 +26,9 @@
                 <ColumnDefinition Width="Auto" />
             </Grid.ColumnDefinitions>
             <TextBlock HorizontalTextAlignment="Right" Text="Start:" Grid.Column="0" VerticalAlignment="Center" />
-            <TextBox HorizontalAlignment="Left" Text="0x0000" x:Name="tbStart" Grid.Column="1" LostFocus="OnLostFocus" VerticalAlignment="Center" />
+            <TextBox HorizontalAlignment="Left" Text="0xE700" x:Name="tbStart" Grid.Column="1" LostFocus="OnLostFocus" VerticalAlignment="Center" />
             <TextBlock HorizontalTextAlignment="Right" Text="End:" Grid.Column="2" VerticalAlignment="Center" />
-            <TextBox HorizontalAlignment="Left" Text="0x0000" x:Name="tbEnd" Grid.Column="3" LostFocus="OnLostFocus" VerticalAlignment="Center" />
+            <TextBox HorizontalAlignment="Left" Text="0xE7FF" x:Name="tbEnd" Grid.Column="3" LostFocus="OnLostFocus" VerticalAlignment="Center" />
         </Grid>
         <ScrollViewer Grid.Row="1">
             <Grid x:Name="IconView">
