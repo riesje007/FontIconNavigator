@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "FontIconNavigator (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "FontIconNavigator (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
